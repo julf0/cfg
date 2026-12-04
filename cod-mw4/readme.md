@@ -1,6 +1,6 @@
 === cfg
 
-ver 2026.05.31 by julf
+ver 2026.12.04 by julf
 
 === path
 
