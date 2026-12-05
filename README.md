@@ -1,39 +1,52 @@
-# Game Configurations
+# 🎮 Game Configurations
 
-A personal collection of configuration files, settings and presets for the games I play.
-
-This repository is meant to be browsed directly on GitHub: pick a game below, open the relevant file, and check its notes before applying it. Configurations reflect my own setup and preferences; they are not universal recommendations.
-
-## Games
-
-| Game | Folder | Files | Notes |
-|---|---|---|---|
-| Apex Legends | [`apex/`](apex/) | [`settings.cfg`](apex/local/settings.cfg) · [`videoconfig.txt`](apex/local/videoconfig.txt) · [`profile.cfg`](apex/profile/profile.cfg) | Local settings, video settings and profile. [Install paths and version](apex/readme.md). |
-| Battlefield 6 | [`bf6/`](bf6/) | [`PROFSAVE_profile`](bf6/PROFSAVE_profile) | Player profile configuration. |
-| Call of Duty (COD26) | [`cod26/`](cod26/) | [`s.1.0.cod26.txt`](cod26/s.1.0.cod26.txt) | Player configuration. [Install path and version](cod26/readme.md). |
-| Counter-Strike 1.6 | [`cs16/`](cs16/) | [`userconfig.cfg`](cs16/userconfig.cfg) | User configuration. |
-| Counter-Strike 2 | [`cs2/`](cs2/) | [`autoexec.cfg`](cs2/autoexec.cfg) · [`cs2_video.txt`](cs2/cs2_video.txt) | Main autoexec and video settings. |
-| Counter-Strike 2 — server | [`cs2/server/`](cs2/server/) | [`1v1.cfg`](cs2/server/1v1.cfg) · [`prac.cfg`](cs2/server/prac.cfg) | Server-side 1v1 and practice presets. |
-| Delta Force | [`delta-force/`](delta-force/) | [`deltaforce-UE5-Engine.ini`](delta-force/deltaforce-UE5-Engine.ini) · [`deltaforce-UE5-Input.ini`](delta-force/deltaforce-UE5-Input.ini) | Unreal Engine graphics and input settings. |
-| Marvel Rivals | [`marvel-rivals/`](marvel-rivals/) | [`marvel-UE5-GameUserSettings.ini`](marvel-rivals/marvel-UE5-GameUserSettings.ini) | Unreal Engine rendering and graphics settings. |
-| Quake III Arena / CPMA | [`quake3arena-cpma/`](quake3arena-cpma/) | [`q3config.cfg`](quake3arena-cpma/q3config.cfg) | Game configuration. |
-| Unreal Tournament 1999 | [`ut99/`](ut99/) | [`user.ini`](ut99/user.ini) | User configuration. |
-
-## Before applying a config
-
-- **Back up your current files** before replacing or editing them.
-- Read any comments and notes inside the file; some settings are intended to be appended rather than used as a full replacement.
-- Check the game version and update date where available. Game updates can make older settings ineffective or incompatible.
-- These files contain personal settings. Hardware, resolution, peripherals and personal preference can change how they feel.
-
-## Versions
-
-Some configs include a version date and author in their header or in the folder's README. Where a version is not documented, it is intentionally left unspecified rather than guessed.
-
-## Structure
-
-Each top-level folder groups files for one game. Related files stay together; for example, the CS2 server presets live in [`cs2/server/`](cs2/server/).
+<p align="center">
+  <strong>A personal collection of game configs, settings and presets.</strong><br>
+  Files I use, tweak and keep around — organized so they're easy to browse right here on GitHub.
+</p>
 
 ---
 
-Maintained by [@julf0](https://github.com/julf0).
+## 📂 Browse configurations
+
+| Game | Configurations | Details |
+|:---|:---|:---|
+| **Apex Legends** | [Settings](apex/local/settings.cfg) · [Video](apex/local/videoconfig.txt) · [Profile](apex/profile/profile.cfg) | [Paths & notes](apex/readme.md) |
+| **Battlefield 6** | [Player profile](bf6/PROFSAVE_profile) | |
+| **Call of Duty (COD26)** | [Player config](cod26/s.1.0.cod26.txt) | [Path & notes](cod26/readme.md) |
+| **Counter-Strike 1.6** | [User config](cs16/userconfig.cfg) | |
+| **Counter-Strike 2** | [Autoexec](cs2/autoexec.cfg) · [Video settings](cs2/cs2_video.txt) | |
+| **Counter-Strike 2 — Server** | [1v1 preset](cs2/server/1v1.cfg) · [Practice preset](cs2/server/prac.cfg) | |
+| **Delta Force** | [Engine](delta-force/deltaforce-UE5-Engine.ini) · [Input](delta-force/deltaforce-UE5-Input.ini) | |
+| **Marvel Rivals** | [Game settings](marvel-rivals/marvel-UE5-GameUserSettings.ini) | |
+| **Quake III Arena / CPMA** | [Game config](quake3arena-cpma/q3config.cfg) | |
+| **Unreal Tournament 1999** | [User config](ut99/user.ini) | |
+
+## ⚠️ A note about updates & compatibility
+
+Some configuration files may no longer be actively maintained, and **their update dates can vary**.
+
+- **Always check the last update date** shown in the file's header or its GitHub history before using it.
+- An older config is not necessarily a broken config. **Many settings may still work just fine**, even if the file hasn't been updated recently.
+- However, game patches can change or remove settings, so compatibility is never guaranteed. If something behaves unexpectedly, restore your backup and test the settings individually.
+
+In short: check the date, use your judgment, and don't assume an old config is automatically unusable. 🙂
+
+## 🛠️ Before you install
+
+1. **Back up your existing configuration** before replacing or editing anything.
+2. Read the comments inside each file. Some configs are meant to be added to an existing file rather than replace it entirely.
+3. Follow the installation path documented in the file or its folder README.
+4. Test changes in-game. These are personal configurations, not universal performance guides.
+
+> These settings reflect my own setup and preferences. Your hardware, resolution, peripherals and play style may call for different values.
+
+## 🗂️ Repository layout
+
+Each folder contains the configuration files for one game. Related presets are grouped together — for example, the CS2 server configs are kept in [`cs2/server/`](cs2/server/).
+
+---
+
+<p align="center">
+  Made and maintained by <a href="https://github.com/julf0">@julf0</a>
+</p>
