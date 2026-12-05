@@ -10,14 +10,13 @@ This repository is meant to be browsed directly on GitHub: pick a game below, op
 |---|---|---|---|
 | Apex Legends | [`apex/`](apex/) | [`settings.cfg`](apex/local/settings.cfg) · [`videoconfig.txt`](apex/local/videoconfig.txt) · [`profile.cfg`](apex/profile/profile.cfg) | Local settings, video settings and profile. [Install paths and version](apex/readme.md). |
 | Battlefield 6 | [`bf6/`](bf6/) | [`PROFSAVE_profile`](bf6/PROFSAVE_profile) | Player profile configuration. |
-| Call of Duty | [`cod-mw4/`](cod-mw4/) | [`s.1.0.cod26.txt`](cod-mw4/s.1.0.cod26.txt) | The folder keeps its original name; the config file is labelled COD26. [Install path and version](cod-mw4/readme.md). |
+| Call of Duty (COD26) | [`cod26/`](cod26/) | [`s.1.0.cod26.txt`](cod26/s.1.0.cod26.txt) | Player configuration. [Install path and version](cod26/readme.md). |
 | Counter-Strike 1.6 | [`cs16/`](cs16/) | [`userconfig.cfg`](cs16/userconfig.cfg) | User configuration. |
 | Counter-Strike 2 | [`cs2/`](cs2/) | [`autoexec.cfg`](cs2/autoexec.cfg) · [`cs2_video.txt`](cs2/cs2_video.txt) | Main autoexec and video settings. |
 | Counter-Strike 2 — server | [`cs2/server/`](cs2/server/) | [`1v1.cfg`](cs2/server/1v1.cfg) · [`prac.cfg`](cs2/server/prac.cfg) | Server-side 1v1 and practice presets. |
 | Delta Force | [`delta-force/`](delta-force/) | [`deltaforce-UE5-Engine.ini`](delta-force/deltaforce-UE5-Engine.ini) · [`deltaforce-UE5-Input.ini`](delta-force/deltaforce-UE5-Input.ini) | Unreal Engine graphics and input settings. |
 | Marvel Rivals | [`marvel-rivals/`](marvel-rivals/) | [`marvel-UE5-GameUserSettings.ini`](marvel-rivals/marvel-UE5-GameUserSettings.ini) | Unreal Engine rendering and graphics settings. |
 | Quake III Arena / CPMA | [`quake3arena-cpma/`](quake3arena-cpma/) | [`q3config.cfg`](quake3arena-cpma/q3config.cfg) | Game configuration. |
-| Roblox (Bloxstrap) | [`roblox-bloxstrap/`](roblox-bloxstrap/) | [`config.json`](roblox-bloxstrap/config.json) | Bloxstrap configuration. |
 | Unreal Tournament 1999 | [`ut99/`](ut99/) | [`user.ini`](ut99/user.ini) | User configuration. |
 
 ## Before applying a config
